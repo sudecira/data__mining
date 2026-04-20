@@ -1,0 +1,23 @@
+Random Forest (Rastgele Orman), birden fazla karar aðacýnýn tahminlerini birleþtirerek 
+daha doðru ve kararlý sonuçlar üreten, hem sýnýflandýrma hem de regresyon problemlerinde 
+kullanýlan güçlü bir topluluk (ensemble) öðrenme algoritmasýdýr. 
+	==>her çeþitten alýp genelleme yapar (ortalama alýr).
+
+
+XGBoost (eXtreme Gradient Boosting), yüksek performanslý, ölçeklenebilir ve açýk kaynaklý 
+bir makine öðrenimi kütüphanesidir.bu algoritma, özellikle büyük veri kümelerinde 
+sýnýflandýrma ve regresyon problemleri için hýz, doðruluk ve esneklik saðlamak amacýyla 
+tasarlanmýþtýr. 
+	==>eksiklikleri tamamlama üzerine gidilir.Ders çýkarýlýr.
+
+
+MSE, MAE ve RMSE, regresyon modellerinin performansýný ölçmek için kullanýlan 
+hata metrikleridir. 
+MAE (Ortalama Mutlak Hata) hatalarýn mutlak ortalamasýný alýrken, 
+
+MSE (Ortalama Kare Hata) hatalarýn karesini alýr ve büyük hatalarý daha sert cezalandýrýr.
+ 
+RMSE, MSE'nin kareköküdür ve hata birimini tahmin edilen deðerle ayný tutar.
+----------------------------------
+!!dizi verilip tahmin ve hatalarý bulun þeklinde sýnavda sorulabilir.
+!!MSE, MAE ve RMSE sýnavda çýkar.
